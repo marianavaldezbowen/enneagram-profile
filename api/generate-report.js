@@ -1,4 +1,4 @@
-// The Shift Profile - report generation
+// The Enneagram Profile - report generation
 // Two-pass: analysis (Sonnet) then writing (Haiku, two calls in parallel).
 
 // This was 'claude-sonnet-5', which this account's API rejected on every single
